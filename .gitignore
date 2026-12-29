@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+**/secrets.toml
+runtime/
+**/__pycache__/
+*.py[cod]
+*.sqlite3*
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/

@@ -1,0 +1,16 @@
+Health: {'status': 'ok', 'embedding': 'hash', 'dimension': 768, 'vector_backend': 'sqlite', 'generation': 'extractive', 'demo_docs': 20, 'demo_chunks': 65, 'note': 'Liveness only. Use authenticated /v1/diagnostics for embedding/index connectivity.'}
+Diagnostics: {'status': 'ok', 'embedding': 'hash', 'dimension': 768, 'demo_points': 65, 'vector_backend': 'sqlite', 'generation': 'extractive', 'note': 'Embedding and configured demo index checked; Gemini is verified by a generated answer.'}
+Answer status: extractive
+Answer: Evidence excerpts (offline; not an LLM-generated answer):
+
+[S1] Annual leave
+Permanent employees receive 20 paid working days of annual leave per calendar year. A request spanning five or more consecutive workdays must be submitted at least 12 calendar days in advance. Unused leave can carry over up to four days and must be used before April 30.
+
+[S2] Sick leave
+Employees have 12 paid sick days annually. When an illness causes three consecutive workday absences, the employee submits a medical certificate through the HR portal. Unused sick leave is not carried into the next year.
+
+[S3] Work schedules
+The standard business workweek is Sunday through Thursday in Bangladesh. Employees eligible for flexible arrangements may start between 08:00 and 10:00. Each employee must overlap with colleagues during core collaboration hours, 11:00 to 15:00.
+Sources: ['hr_leave.txt', 'hr_leave.txt', 'hr_leave.txt']
+Private upload: 1 chunks; retrieval: 1
+HTTP smoke passed.

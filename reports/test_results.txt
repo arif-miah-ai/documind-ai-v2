@@ -1,0 +1,19 @@
+test_artifacts (test_documind.DocuMindTests.test_artifacts) ... ok
+test_auth (test_documind.DocuMindTests.test_auth) ... ok
+test_bangla (test_documind.DocuMindTests.test_bangla) ... ok
+test_bm25 (test_documind.DocuMindTests.test_bm25) ... ok
+test_demo_immutable (test_documind.DocuMindTests.test_demo_immutable) ... ok
+test_file_formats (test_documind.DocuMindTests.test_file_formats) ... ok
+test_gemini_citations_mock (test_documind.DocuMindTests.test_gemini_citations_mock) ... ok
+test_health (test_documind.DocuMindTests.test_health) ... ok
+test_modes (test_documind.DocuMindTests.test_modes) ... ok
+test_no_context (test_documind.DocuMindTests.test_no_context) ... ok
+test_qdrant_filter_mock (test_documind.DocuMindTests.test_qdrant_filter_mock) ... ok
+test_rate_limit (test_documind.DocuMindTests.test_rate_limit) ... ok
+test_summary_and_validation (test_documind.DocuMindTests.test_summary_and_validation) ... ok
+test_upload_isolation_delete (test_documind.DocuMindTests.test_upload_isolation_delete) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.577s
+
+OK

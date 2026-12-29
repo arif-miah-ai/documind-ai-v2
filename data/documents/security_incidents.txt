@@ -1,0 +1,8 @@
+Critical incidents
+A critical security incident receives acknowledgement within 15 minutes by the security response team. The incident commander opens a tracking record and coordinates the response; detailed evidence remains restricted to authorized staff.
+
+Lost devices
+Employees must report a missing company laptop or mobile device to the service desk within 60 minutes of discovery. Device enrollment enables the security team to remotely lock the device under its incident procedure.
+
+Phishing
+Suspicious messages should be reported using the approved phishing-report button. Employees must not open suspicious attachments or enter credentials into linked pages. Security awareness refreshers occur once each year.

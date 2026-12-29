@@ -1,0 +1,6 @@
+service,owner,availability,tier
+Identity Gateway,Security,99.95%,Critical
+Document Portal,Platform,99.7%,Standard
+Billing Hub,Finance,99.8%,High
+Data Warehouse,Analytics,99.6%,Standard
+Support Desk,Customer Success,99.5%,High

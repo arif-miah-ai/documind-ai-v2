@@ -1,0 +1,8 @@
+Deletion requests
+The privacy team verifies customer data erasure requests and completes them within 25 calendar days. Requests with legal retention requirements are reviewed separately and the customer receives an explanation.
+
+Log retention
+Routine production application logs are retained for 75 days, after which the automated lifecycle removes them. Access to logs is restricted to authorized engineering and security personnel.
+
+Data exports
+Customer data exports require documented manager approval and encryption at rest and in transit. Personal identifiers must be minimized; distribution is limited to the approved recipients.

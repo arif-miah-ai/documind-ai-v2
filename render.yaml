@@ -1,0 +1,18 @@
+# Baseline, no external model. For semantic cloud deployment create a Docker web
+# service using Dockerfile.semantic, sufficient RAM, and the guide's variables.
+services:
+  - type: web
+    name: documind-ai-v2
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: EMBED_PROVIDER
+        value: hash
+      - key: VECTOR_BACKEND
+        value: sqlite
+      - key: GENERATION_PROVIDER
+        value: extractive
+      - key: DOCUMIND_API_KEY
+        generateValue: true

@@ -1,0 +1,8 @@
+Test coverage
+Every release candidate runs unit, integration and contract tests in the CI pipeline. A failed mandatory check blocks merging unless a documented exception is approved.
+
+Defect severity
+A critical defect blocking a core workflow requires immediate triage. High-priority defects must be assigned to an owner within one business day. Lower-priority defects follow the normal backlog process.
+
+Review cadence
+Quality metrics are reviewed every two weeks by engineering and product leads. The review covers escaped defects, regression trends and flaky test rates.

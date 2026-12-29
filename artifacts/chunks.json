@@ -1,0 +1,392 @@
+[
+  {
+    "id": "4f67fc02-4882-5575-bcd2-71e0070a6a89",
+    "filename": "billing_policy.txt",
+    "location": "section 1, chunk 1",
+    "text": "Trial terms\nA new customer trial lasts 21 calendar days. Customers who cancel before the trial expires avoid subscription charges. Trial features can be accessed after accepting the service terms."
+  },
+  {
+    "id": "82dbd55a-55b2-5c00-a774-d8550ecc0eb8",
+    "filename": "billing_policy.txt",
+    "location": "section 2, chunk 1",
+    "text": "Refund review\nRefund requests are reviewed within seven business days. Approved reimbursements return to the customer's original payment method. Billing may request a transaction reference to validate the request."
+  },
+  {
+    "id": "92465787-88c6-577b-bad9-c0d7cc6fa751",
+    "filename": "billing_policy.txt",
+    "location": "section 3, chunk 1",
+    "text": "Invoice records\nInvoices are issued on the first business day of every month. Customers can download prior invoices from their billing portal for 24 months. Contact billing support if historical records are required."
+  },
+  {
+    "id": "90c7b2b5-bb30-52be-890a-907cb6ca06ca",
+    "filename": "bn_finance.txt",
+    "location": "section 1, chunk 1",
+    "text": "খরচ দাখিল\nব্যবসায়িক খরচের রসিদ এবং কারণ ২১ ক্যালেন্ডার দিনের মধ্যে জমা দিতে হবে। দেরিতে দাখিল করা খরচ ম্যানেজার পর্যালোচনা করেন।"
+  },
+  {
+    "id": "1a1a48b8-45ed-52ab-97b0-20aee2c01265",
+    "filename": "bn_finance.txt",
+    "location": "section 2, chunk 1",
+    "text": "অর্থ ফেরত\nঅনুমোদিত দেশীয় খরচ ১২ কার্যদিবসের মধ্যে ফেরত দেওয়া হয়। বিদেশি খরচের ক্ষেত্রে মুদ্রা রূপান্তরের নথি দিতে হয়।"
+  },
+  {
+    "id": "e6e29f7b-5239-5d6b-95ea-86131fbca2b4",
+    "filename": "bn_finance.txt",
+    "location": "section 3, chunk 1",
+    "text": "ক্রয়\n৭৫০ কাল্পনিক ক্রেডিটের বেশি ক্রয়ের জন্য বিভাগীয় প্রধানের অনুমোদন নিতে হবে। ক্রয়ের উদ্দেশ্য নথিভুক্ত রাখতে হবে।"
+  },
+  {
+    "id": "333b0013-2a68-5091-a8f6-e68d87e0576c",
+    "filename": "bn_hr.txt",
+    "location": "section 1, chunk 1",
+    "text": "বার্ষিক ছুটি\nপূর্ণকালীন কর্মীরা বছরে ২০ কার্যদিবসের বেতনসহ বার্ষিক ছুটি পান। টানা পাঁচ বা বেশি কার্যদিবসের ছুটির আবেদন ১২ দিন আগে জমা দিতে হবে। অব্যবহৃত ছুটির সর্বোচ্চ চার দিন পরের বছরে নেওয়া যায়।"
+  },
+  {
+    "id": "b9af9a12-d127-5e56-bf95-46536d0c0cfe",
+    "filename": "bn_hr.txt",
+    "location": "section 2, chunk 1",
+    "text": "অসুস্থতা\nকর্মীরা প্রতি বছরে ১২ দিনের বেতনসহ অসুস্থতার ছুটি পান। টানা তিন কার্যদিবস অনুপস্থিত থাকলে চিকিৎসা সনদ এইচআর পোর্টালে জমা দিতে হবে।"
+  },
+  {
+    "id": "83c092d0-8fc9-50bb-af63-af446d2ec650",
+    "filename": "bn_hr.txt",
+    "location": "section 3, chunk 1",
+    "text": "কাজের সময়\nসহযোগিতার মূল সময় স্থানীয় সময় সকাল ১১টা থেকে বিকেল ৩টা পর্যন্ত। কর্মীরা অনুমোদন সাপেক্ষে সকাল ৮টা থেকে ১০টার মধ্যে কাজ শুরু করতে পারেন।"
+  },
+  {
+    "id": "2fc4db8e-eb7e-52c5-880a-3ec66bfb0d28",
+    "filename": "bn_security.txt",
+    "location": "section 1, chunk 1",
+    "text": "ডিভাইস হারানো\nকোম্পানির ডিভাইস হারিয়ে গেলে বিষয়টি জানার ৬০ মিনিটের মধ্যে সার্ভিস ডেস্কে রিপোর্ট করতে হবে। ডিভাইস হারিয়ে যাওয়ার তথ্য কেবল অনুমোদিত ব্যক্তিদের জানানো উচিত।"
+  },
+  {
+    "id": "9f1d220c-f231-55d9-a316-42bc7168db49",
+    "filename": "bn_security.txt",
+    "location": "section 2, chunk 1",
+    "text": "ইনসিডেন্ট\nগুরুতর নিরাপত্তা ইনসিডেন্টের ক্ষেত্রে সিকিউরিটি টিম ১৫ মিনিটের মধ্যে প্রাথমিক সাড়া দেবে। ইনসিডেন্ট কমান্ডার পরবর্তী কাজের সমন্বয় করবেন।"
+  },
+  {
+    "id": "c1424588-55b5-54fd-baed-0fed16c0c5ad",
+    "filename": "bn_security.txt",
+    "location": "section 3, chunk 1",
+    "text": "অনুমতি\nপ্রতি ৯০ দিনে সিস্টেমে প্রবেশের অনুমতি পর্যালোচনা করা হয়। বিশেষ অধিকারপ্রাপ্ত অ্যাকাউন্টের জন্য অতিরিক্ত নিরাপত্তা অনুমোদন দরকার।"
+  },
+  {
+    "id": "2007d1df-ec70-5b48-8b3d-68d2414c5232",
+    "filename": "business_continuity.pdf",
+    "location": "page 1, chunk 1",
+    "text": "Novera Labs — Fictional Knowledge Base\nBackup retention\nProduction databases receive daily backups retained for 35 days. Backup access is\nrestricted to recovery operators; administrators verify completed backups through\nmonitoring dashboards.\nBusiness Continuity | Section 1"
+  },
+  {
+    "id": "52587ea2-d3a5-52c1-9029-e9e1f955bc7b",
+    "filename": "business_continuity.pdf",
+    "location": "page 2, chunk 1",
+    "text": "Novera Labs — Fictional Knowledge Base\nRecovery goals\nThe recovery point objective is 12 hours and the recovery time objective is six hours.\nCritical services maintain a documented restore sequence, and restoration exercises take\nplace twice per year.\nBusiness Continuity | Section 2"
+  },
+  {
+    "id": "ca522d33-52d3-5217-8cef-20286cee2ea2",
+    "filename": "business_continuity.pdf",
+    "location": "page 3, chunk 1",
+    "text": "Novera Labs — Fictional Knowledge Base\nCoordination site\nThe designated emergency coordination location is Site Willow. Team leads confirm\nemployee safety within three hours of continuity plan activation. The coordinator\npublishes an update every four hours.\nBusiness Continuity | Section 3"
+  },
+  {
+    "id": "ed0dc722-f359-5f98-9054-2b20156fd0c4",
+    "filename": "engineering_release.docx",
+    "location": "paragraph 1, chunk 1",
+    "text": "Novera Labs — Engineering Release"
+  },
+  {
+    "id": "b5525ee0-5c4b-5d56-87e3-6b0a646230e1",
+    "filename": "engineering_release.docx",
+    "location": "paragraph 3, chunk 1",
+    "text": "Release approvals\nProduction code changes need two peer approvals and successful automated tests. The release owner also verifies monitoring and rollback readiness before approving deployment. Emergency exceptions must be documented afterward."
+  },
+  {
+    "id": "bad1bff7-0bf8-5c1a-ad4f-1ee2444625d8",
+    "filename": "engineering_release.docx",
+    "location": "paragraph 5, chunk 1",
+    "text": "Rollout stages\nThe standard traffic rollout exposes 10 percent, then 25 percent, then 100 percent of users to the new version. Each stage is monitored for error rate and latency before proceeding."
+  },
+  {
+    "id": "00fdeca3-6d38-589f-9eba-80e50759171a",
+    "filename": "engineering_release.docx",
+    "location": "paragraph 7, chunk 1",
+    "text": "Rollback trigger\nBegin rollback when the service error rate exceeds 3 percent for five consecutive minutes after deployment. The on-call engineer owns coordination and informs the release manager."
+  },
+  {
+    "id": "474a28d1-4236-5083-95d2-3ef9f5c3e3fa",
+    "filename": "facilities.txt",
+    "location": "section 1, chunk 1",
+    "text": "Visitor access\nAll visitors sign in at reception and wear a visitor badge. A host must accompany them in restricted areas. Visitor badges are returned upon departure."
+  },
+  {
+    "id": "e755323a-a3b2-582b-b944-a3755b3ba49f",
+    "filename": "facilities.txt",
+    "location": "section 2, chunk 1",
+    "text": "Maintenance\nNon-critical maintenance requests receive acknowledgement within one business day. Facilities assigns an estimated completion time when sufficient details are available."
+  },
+  {
+    "id": "fc0705bc-3090-55dd-a191-32dc5ad84f3a",
+    "filename": "facilities.txt",
+    "location": "section 3, chunk 1",
+    "text": "Meeting rooms\nConference rooms may be reserved up to 14 calendar days ahead. Reservations should be cancelled if no longer needed. Shared rooms are left clean and ready for the next team."
+  },
+  {
+    "id": "30055bd6-d878-5bc1-acd9-f053a219182c",
+    "filename": "hr_leave.txt",
+    "location": "section 1, chunk 1",
+    "text": "Annual leave\nPermanent employees receive 20 paid working days of annual leave per calendar year. A request spanning five or more consecutive workdays must be submitted at least 12 calendar days in advance. Unused leave can carry over up to four days and must be used before April 30."
+  },
+  {
+    "id": "5cb98bb6-4cc3-5cac-8cf6-92f6cb9aeecf",
+    "filename": "hr_leave.txt",
+    "location": "section 2, chunk 1",
+    "text": "Sick leave\nEmployees have 12 paid sick days annually. When an illness causes three consecutive workday absences, the employee submits a medical certificate through the HR portal. Unused sick leave is not carried into the next year."
+  },
+  {
+    "id": "f50ba132-a402-5285-b1ba-8dc575e42fa3",
+    "filename": "hr_leave.txt",
+    "location": "section 3, chunk 1",
+    "text": "Work schedules\nThe standard business workweek is Sunday through Thursday in Bangladesh. Employees eligible for flexible arrangements may start between 08:00 and 10:00. Each employee must overlap with colleagues during core collaboration hours, 11:00 to 15:00."
+  },
+  {
+    "id": "ca343cfd-8f0b-5fba-bced-bdbc178e48eb",
+    "filename": "identity_access.docx",
+    "location": "paragraph 1, chunk 1",
+    "text": "Novera Labs — Identity Access"
+  },
+  {
+    "id": "dea8216e-023e-58e7-aee4-0373ecb7513c",
+    "filename": "identity_access.docx",
+    "location": "paragraph 3, chunk 1",
+    "text": "Authentication\nCompany cloud services require multi-factor authentication. Passwords must contain at least 16 characters and be unique. Staff use an approved password manager to store secrets and must not share login credentials."
+  },
+  {
+    "id": "40affc0b-c1c2-56aa-a7b0-93c6b9e8f722",
+    "filename": "identity_access.docx",
+    "location": "paragraph 5, chunk 1",
+    "text": "Access reviews\nSystem owners perform access certification every 90 days. Each access request specifies a business justification, scope, owner and expiry date. Privileged access requires an additional security approval."
+  },
+  {
+    "id": "2b0f48e2-4fce-51bd-a639-dc4bd3bc6046",
+    "filename": "identity_access.docx",
+    "location": "paragraph 7, chunk 1",
+    "text": "Offboarding\nHuman resources notifies IT before an employee's departure. Account access is disabled by the end of the final working day, including cloud identity and internal applications. Exceptions require documented security approval."
+  },
+  {
+    "id": "c0e9b8e3-32a0-5e57-b535-2204477a0a81",
+    "filename": "learning_policy.txt",
+    "location": "section 1, chunk 1",
+    "text": "Development allowance\nEach employee receives an annual learning allowance of 500 fictional credits. External courses require line-manager approval before registration. Unused allowances expire at year end."
+  },
+  {
+    "id": "34f30ab0-f6bd-5d2e-bfa1-a580bbb2282e",
+    "filename": "learning_policy.txt",
+    "location": "section 2, chunk 1",
+    "text": "New hire training\nNew employees must complete security awareness training within eight business days of joining. Completion records are maintained through the learning portal."
+  },
+  {
+    "id": "df55f423-abe1-5308-adc1-6d4a692504dc",
+    "filename": "learning_policy.txt",
+    "location": "section 3, chunk 1",
+    "text": "Mentorship\nMentoring check-ins are scheduled every six weeks. The mentor helps set learning objectives and tracks agreed goals. Mentoring does not replace formal performance reviews."
+  },
+  {
+    "id": "79224fcc-e4ed-5409-b662-da524fb0749d",
+    "filename": "onboarding.txt",
+    "location": "section 1, chunk 1",
+    "text": "Account creation\nNew employee accounts are provisioned within two business days after HR confirms the start date. Managers verify role-specific access requests before access is granted."
+  },
+  {
+    "id": "05e5a881-9ee7-52cb-b09b-ab6ea65de6c9",
+    "filename": "onboarding.txt",
+    "location": "section 2, chunk 1",
+    "text": "Orientation\nNew hires attend the introductory orientation on their first working day. The program explains the handbook, communication tools, responsible data handling and escalation channels."
+  },
+  {
+    "id": "a2681a5f-2ed9-5049-b996-f059840f1ed7",
+    "filename": "onboarding.txt",
+    "location": "section 3, chunk 1",
+    "text": "Probation\nStandard probation lasts 100 calendar days. Managers hold a progress discussion halfway through probation and document the final recommendation before the probation period ends."
+  },
+  {
+    "id": "878ebfa8-6650-5490-a506-374dac8798b9",
+    "filename": "privacy_policy.txt",
+    "location": "section 1, chunk 1",
+    "text": "Deletion requests\nThe privacy team verifies customer data erasure requests and completes them within 25 calendar days. Requests with legal retention requirements are reviewed separately and the customer receives an explanation."
+  },
+  {
+    "id": "e1e0d0a1-98bb-5451-8924-6c201179dd00",
+    "filename": "privacy_policy.txt",
+    "location": "section 2, chunk 1",
+    "text": "Log retention\nRoutine production application logs are retained for 75 days, after which the automated lifecycle removes them. Access to logs is restricted to authorized engineering and security personnel."
+  },
+  {
+    "id": "6f3a2159-ee02-5437-8801-478b9f899afa",
+    "filename": "privacy_policy.txt",
+    "location": "section 3, chunk 1",
+    "text": "Data exports\nCustomer data exports require documented manager approval and encryption at rest and in transit. Personal identifiers must be minimized; distribution is limited to the approved recipients."
+  },
+  {
+    "id": "523a44be-37ff-5223-9374-7f4942240c19",
+    "filename": "procurement.docx",
+    "location": "paragraph 1, chunk 1",
+    "text": "Novera Labs — Procurement"
+  },
+  {
+    "id": "b265ca45-aaa9-5004-a31d-100fa1b0a232",
+    "filename": "procurement.docx",
+    "location": "paragraph 3, chunk 1",
+    "text": "Purchase approval\nPurchase orders greater than 750 fictional credits require department-head approval before an order is submitted. Purchases below that value still require a documented business purpose."
+  },
+  {
+    "id": "f3c4a429-52c7-5f90-a342-3a040334c1c1",
+    "filename": "procurement.docx",
+    "location": "paragraph 5, chunk 1",
+    "text": "Supplier invoices\nApproved supplier invoices are settled within 28 calendar days after receipt. The finance team reconciles invoice amounts against purchase orders before scheduling payment."
+  },
+  {
+    "id": "55694419-bad3-5148-b576-33850457806f",
+    "filename": "procurement.docx",
+    "location": "paragraph 7, chunk 1",
+    "text": "Asset inventory\nNew hardware must be entered in the company inventory within three business days of delivery. Each record includes its asset identifier, assigned owner and warranty expiry."
+  },
+  {
+    "id": "30e537d1-e08d-53a3-a1ae-dd84a4242436",
+    "filename": "quality_testing.txt",
+    "location": "section 1, chunk 1",
+    "text": "Test coverage\nEvery release candidate runs unit, integration and contract tests in the CI pipeline. A failed mandatory check blocks merging unless a documented exception is approved."
+  },
+  {
+    "id": "f937ecb9-676d-59c1-adca-0ed83e15da8f",
+    "filename": "quality_testing.txt",
+    "location": "section 2, chunk 1",
+    "text": "Defect severity\nA critical defect blocking a core workflow requires immediate triage. High-priority defects must be assigned to an owner within one business day. Lower-priority defects follow the normal backlog process."
+  },
+  {
+    "id": "0de7ec6e-dd5d-5893-8ad6-395c26556262",
+    "filename": "quality_testing.txt",
+    "location": "section 3, chunk 1",
+    "text": "Review cadence\nQuality metrics are reviewed every two weeks by engineering and product leads. The review covers escaped defects, regression trends and flaky test rates."
+  },
+  {
+    "id": "1e637f0a-d691-592a-9cdc-8f50cd195dad",
+    "filename": "remote_work.txt",
+    "location": "section 1, chunk 1",
+    "text": "Remote eligibility\nAfter completing probation, employees may request up to two remote workdays each week with written manager approval. Unapproved remote days are recorded as attendance exceptions. Remote arrangements are reviewed quarterly."
+  },
+  {
+    "id": "0b9fd39a-dc11-5f91-b2c5-8c3e3876cb4c",
+    "filename": "remote_work.txt",
+    "location": "section 2, chunk 1",
+    "text": "Secure access\nRemote access to internal applications requires the company VPN and multi-factor authentication. Public shared computers must not be used to access company systems. Report access problems through the internal service desk."
+  },
+  {
+    "id": "9a3e94f6-1997-51fa-83c8-4b8a73275fd3",
+    "filename": "remote_work.txt",
+    "location": "section 3, chunk 1",
+    "text": "Equipment\nApproved remote staff can borrow a headset and company laptop. Equipment returns must be arranged with IT within five business days of employment termination. Personal equipment purchases are not automatically reimbursed."
+  },
+  {
+    "id": "d9cd7143-5e95-5cb2-8db1-c2b2a8064851",
+    "filename": "security_incidents.txt",
+    "location": "section 1, chunk 1",
+    "text": "Critical incidents\nA critical security incident receives acknowledgement within 15 minutes by the security response team. The incident commander opens a tracking record and coordinates the response; detailed evidence remains restricted to authorized staff."
+  },
+  {
+    "id": "4a3e8d30-73c9-56bb-bea2-251c813e6f0e",
+    "filename": "security_incidents.txt",
+    "location": "section 2, chunk 1",
+    "text": "Lost devices\nEmployees must report a missing company laptop or mobile device to the service desk within 60 minutes of discovery. Device enrollment enables the security team to remotely lock the device under its incident procedure."
+  },
+  {
+    "id": "1ec63e4a-655a-5e0f-bf6d-852df6b8183c",
+    "filename": "security_incidents.txt",
+    "location": "section 3, chunk 1",
+    "text": "Phishing\nSuspicious messages should be reported using the approved phishing-report button. Employees must not open suspicious attachments or enter credentials into linked pages. Security awareness refreshers occur once each year."
+  },
+  {
+    "id": "10d28234-61ac-5c15-b5cc-b306f528c75c",
+    "filename": "service_catalog.csv",
+    "location": "row 2, chunk 1",
+    "text": "service: Identity Gateway | owner: Security | availability: 99.95% | tier: Critical"
+  },
+  {
+    "id": "dbf06e36-7690-53c3-a6a7-bab279bdc37e",
+    "filename": "service_catalog.csv",
+    "location": "row 3, chunk 1",
+    "text": "service: Document Portal | owner: Platform | availability: 99.7% | tier: Standard"
+  },
+  {
+    "id": "d29af954-a91c-520e-9ab5-2deeec16f52d",
+    "filename": "service_catalog.csv",
+    "location": "row 4, chunk 1",
+    "text": "service: Billing Hub | owner: Finance | availability: 99.8% | tier: High"
+  },
+  {
+    "id": "ff79c121-1362-5384-b135-f57b80fd7ad3",
+    "filename": "service_catalog.csv",
+    "location": "row 5, chunk 1",
+    "text": "service: Data Warehouse | owner: Analytics | availability: 99.6% | tier: Standard"
+  },
+  {
+    "id": "b754451c-129e-547b-bcb7-24c0a023721e",
+    "filename": "service_catalog.csv",
+    "location": "row 6, chunk 1",
+    "text": "service: Support Desk | owner: Customer Success | availability: 99.5% | tier: High"
+  },
+  {
+    "id": "4b4afdef-4751-5fb8-b233-f0d7d7ef3cad",
+    "filename": "support_playbook.pdf",
+    "location": "page 1, chunk 1",
+    "text": "Novera Labs — Fictional Knowledge Base\nService desk hours\nCustomer support operates Monday through Friday, 09:00 to 18:00 local time, except\npublished holidays. Tickets received outside service hours enter the queue at the\nbeginning of the next business day unless marked urgent.\nSupport Playbook | Section 1"
+  },
+  {
+    "id": "844a0129-5113-550e-a9a5-571951403398",
+    "filename": "support_playbook.pdf",
+    "location": "page 2, chunk 1",
+    "text": "Novera Labs — Fictional Knowledge Base\nResponse targets\nNormal priority requests receive an initial response within eight business hours. Urgent\ncustomer outages receive an initial response within 45 minutes. The support lead\nmonitors overdue queue items and assigns an owner.\nSupport Playbook | Section 2"
+  },
+  {
+    "id": "376b2fda-daf3-555b-9ae4-e7c52456fdc6",
+    "filename": "support_playbook.pdf",
+    "location": "page 3, chunk 1",
+    "text": "Novera Labs — Fictional Knowledge Base\nEscalation updates\nDuring an active urgent outage, affected customers receive a progress update every two\nbusiness hours. Escalation tickets include impact, reproduction instructions,\nenvironment details and redacted logs.\nSupport Playbook | Section 3"
+  },
+  {
+    "id": "77d45491-114c-5fe4-be85-8a9c8935224a",
+    "filename": "travel_expenses.txt",
+    "location": "section 1, chunk 1",
+    "text": "Submission deadline\nBusiness expense claims must include original receipts and a purpose statement. Employees submit claims within 21 calendar days of the expense date. Late claims require manager review."
+  },
+  {
+    "id": "562f5b3e-985c-5541-bbf2-93111c9d1422",
+    "filename": "travel_expenses.txt",
+    "location": "section 2, chunk 1",
+    "text": "Reimbursement\nApproved domestic expense claims are reimbursed within 12 business days. International claims require currency conversion documentation and may take longer when verification is necessary."
+  },
+  {
+    "id": "9a0ebd17-6404-5d20-8cdc-bb9116eefdd3",
+    "filename": "travel_expenses.txt",
+    "location": "section 3, chunk 1",
+    "text": "Travel approval\nInternational business travel requires department-head and finance approval before booking. Staff use the designated travel provider unless an exception is authorized."
+  },
+  {
+    "id": "32acec3e-9bd4-50b7-a68c-5607bb1e424a",
+    "filename": "vendor_management.txt",
+    "location": "section 1, chunk 1",
+    "text": "Vendor review\nSuppliers handling sensitive information undergo an initial security assessment and subsequent review every 12 months. The procurement owner tracks remediation actions and contract renewal dates."
+  },
+  {
+    "id": "6ba7c7b7-79f1-54e1-a0ed-9a15a97fd1d0",
+    "filename": "vendor_management.txt",
+    "location": "section 2, chunk 1",
+    "text": "Contract renewal\nThe procurement team begins renewal review 45 calendar days before a contract expires. A supplier with unresolved material issues requires additional approval to renew."
+  },
+  {
+    "id": "3507f2c3-6252-527c-afa3-ded6c45e30bc",
+    "filename": "vendor_management.txt",
+    "location": "section 3, chunk 1",
+    "text": "Exit process\nAt contract termination, vendors return or delete company information within 30 calendar days unless retention is legally required. The vendor owner collects evidence of completion."
+  }
+]

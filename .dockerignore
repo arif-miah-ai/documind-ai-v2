@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+**/secrets.toml
+**/__pycache__
+runtime
+notebooks
+tests
+reports
+docs
+frontend
+data
+*.zip

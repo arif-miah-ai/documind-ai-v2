@@ -1,0 +1,793 @@
+[
+  {
+    "id": "q001",
+    "question": "How much paid vacation does a permanent employee get each year?",
+    "gold_answer": "20 paid working days",
+    "gold_documents": [
+      "hr_leave.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q002",
+    "question": "At what point is a medical certificate required for absence?",
+    "gold_answer": "three consecutive workdays",
+    "gold_documents": [
+      "hr_leave.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q003",
+    "question": "What are the core collaboration hours?",
+    "gold_answer": "11:00 to 15:00",
+    "gold_documents": [
+      "hr_leave.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q004",
+    "question": "How many work-from-home days are allowed weekly after probation?",
+    "gold_answer": "two remote workdays",
+    "gold_documents": [
+      "remote_work.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q005",
+    "question": "What is required to access internal apps remotely?",
+    "gold_answer": "company VPN and multi-factor authentication",
+    "gold_documents": [
+      "remote_work.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q006",
+    "question": "When must borrowed remote work equipment be returned?",
+    "gold_answer": "within five business days",
+    "gold_documents": [
+      "remote_work.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q007",
+    "question": "How quickly should the security team acknowledge a critical incident?",
+    "gold_answer": "15 minutes",
+    "gold_documents": [
+      "security_incidents.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q008",
+    "question": "What is the deadline to report a missing corporate device?",
+    "gold_answer": "60 minutes",
+    "gold_documents": [
+      "security_incidents.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q009",
+    "question": "How frequently is security awareness refreshed?",
+    "gold_answer": "once each year",
+    "gold_documents": [
+      "security_incidents.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q010",
+    "question": "What minimum password length is mandated?",
+    "gold_answer": "16 characters",
+    "gold_documents": [
+      "identity_access.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q011",
+    "question": "How often are permissions reviewed?",
+    "gold_answer": "every 90 days",
+    "gold_documents": [
+      "identity_access.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q012",
+    "question": "When should a departing employee's accounts be disabled?",
+    "gold_answer": "by the end of the final working day",
+    "gold_documents": [
+      "identity_access.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q013",
+    "question": "When is normal customer support open?",
+    "gold_answer": "Monday through Friday, 09:00 to 18:00",
+    "gold_documents": [
+      "support_playbook.pdf"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q014",
+    "question": "What is the initial response target for an urgent outage?",
+    "gold_answer": "45 minutes",
+    "gold_documents": [
+      "support_playbook.pdf"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q015",
+    "question": "How often are customers updated during urgent outages?",
+    "gold_answer": "every two business hours",
+    "gold_documents": [
+      "support_playbook.pdf"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q016",
+    "question": "How long does the free trial run?",
+    "gold_answer": "21 calendar days",
+    "gold_documents": [
+      "billing_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q017",
+    "question": "How long does billing take to review refunds?",
+    "gold_answer": "seven business days",
+    "gold_documents": [
+      "billing_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q018",
+    "question": "For how long can customers retrieve past invoices?",
+    "gold_answer": "24 months",
+    "gold_documents": [
+      "billing_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q019",
+    "question": "How many peer approvals are needed for a standard release?",
+    "gold_answer": "two peer approvals",
+    "gold_documents": [
+      "engineering_release.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q020",
+    "question": "What sequence of rollout percentages is used?",
+    "gold_answer": "10 percent, 25 percent, 100 percent",
+    "gold_documents": [
+      "engineering_release.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q021",
+    "question": "What error threshold triggers a rollback after release?",
+    "gold_answer": "3 percent for five consecutive minutes",
+    "gold_documents": [
+      "engineering_release.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q022",
+    "question": "For how long are database backup copies kept?",
+    "gold_answer": "35 days",
+    "gold_documents": [
+      "business_continuity.pdf"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q023",
+    "question": "What is the target time to restore service?",
+    "gold_answer": "six hours",
+    "gold_documents": [
+      "business_continuity.pdf"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q024",
+    "question": "Where is the emergency coordination location?",
+    "gold_answer": "Site Willow",
+    "gold_documents": [
+      "business_continuity.pdf"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q025",
+    "question": "What is the time limit for verified erasure requests?",
+    "gold_answer": "25 calendar days",
+    "gold_documents": [
+      "privacy_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q026",
+    "question": "How long are ordinary application logs retained?",
+    "gold_answer": "75 days",
+    "gold_documents": [
+      "privacy_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q027",
+    "question": "What safeguards are mandatory for exporting customer data?",
+    "gold_answer": "documented manager approval and encryption at rest and in transit",
+    "gold_documents": [
+      "privacy_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q028",
+    "question": "When is department-head approval required for purchase orders?",
+    "gold_answer": "greater than 750 fictional credits",
+    "gold_documents": [
+      "procurement.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q029",
+    "question": "How long does finance have to pay accepted supplier invoices?",
+    "gold_answer": "28 calendar days",
+    "gold_documents": [
+      "procurement.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q030",
+    "question": "When must newly delivered hardware be inventoried?",
+    "gold_answer": "within three business days",
+    "gold_documents": [
+      "procurement.docx"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q031",
+    "question": "What annual education budget is provided to employees?",
+    "gold_answer": "500 fictional credits",
+    "gold_documents": [
+      "learning_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q032",
+    "question": "How soon must new staff finish security awareness training?",
+    "gold_answer": "eight business days",
+    "gold_documents": [
+      "learning_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q033",
+    "question": "How frequently are mentoring sessions scheduled?",
+    "gold_answer": "every six weeks",
+    "gold_documents": [
+      "learning_policy.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q034",
+    "question": "By when should expense receipts be submitted?",
+    "gold_answer": "within 21 calendar days",
+    "gold_documents": [
+      "travel_expenses.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q035",
+    "question": "What is the reimbursement timeline for domestic claims?",
+    "gold_answer": "12 business days",
+    "gold_documents": [
+      "travel_expenses.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q036",
+    "question": "Who must approve international business travel?",
+    "gold_answer": "department head and finance",
+    "gold_documents": [
+      "travel_expenses.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q037",
+    "question": "Which tests are mandatory for release candidates?",
+    "gold_answer": "unit, integration and contract tests",
+    "gold_documents": [
+      "quality_testing.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q038",
+    "question": "When must a high-priority defect get an owner?",
+    "gold_answer": "within one business day",
+    "gold_documents": [
+      "quality_testing.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q039",
+    "question": "How frequently are quality metrics reviewed?",
+    "gold_answer": "every two weeks",
+    "gold_documents": [
+      "quality_testing.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q040",
+    "question": "How often are sensitive-data suppliers reassessed?",
+    "gold_answer": "every 12 months",
+    "gold_documents": [
+      "vendor_management.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q041",
+    "question": "How far before expiry does contract renewal review begin?",
+    "gold_answer": "45 calendar days",
+    "gold_documents": [
+      "vendor_management.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q042",
+    "question": "How long does a terminated supplier have to remove company data?",
+    "gold_answer": "30 calendar days",
+    "gold_documents": [
+      "vendor_management.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q043",
+    "question": "পূর্ণকালীন কর্মীদের বছরে বেতনসহ ছুটি কত দিন?",
+    "gold_answer": "২০ কার্যদিবস",
+    "gold_documents": [
+      "bn_hr.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q044",
+    "question": "অসুস্থতার ছুটির জন্য কয় দিন অনুপস্থিত হলে সনদ লাগবে?",
+    "gold_answer": "তিন কার্যদিবস",
+    "gold_documents": [
+      "bn_hr.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q045",
+    "question": "দলের সহযোগিতার মূল সময় কখন?",
+    "gold_answer": "সকাল ১১টা থেকে বিকেল ৩টা",
+    "gold_documents": [
+      "bn_hr.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q046",
+    "question": "ডিভাইস হারালে কত মিনিটের মধ্যে জানাতে হবে?",
+    "gold_answer": "৬০ মিনিট",
+    "gold_documents": [
+      "bn_security.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q047",
+    "question": "গুরুতর নিরাপত্তা ঘটনার প্রাথমিক সাড়া কত সময়ের মধ্যে?",
+    "gold_answer": "১৫ মিনিট",
+    "gold_documents": [
+      "bn_security.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q048",
+    "question": "কত দিন পরপর অ্যাক্সেস পর্যালোচনা হয়?",
+    "gold_answer": "৯০ দিনে",
+    "gold_documents": [
+      "bn_security.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q049",
+    "question": "ব্যবসায়িক খরচের রসিদ কত দিনের মধ্যে দাখিল করতে হয়?",
+    "gold_answer": "২১ ক্যালেন্ডার দিন",
+    "gold_documents": [
+      "bn_finance.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q050",
+    "question": "অনুমোদিত দেশীয় খরচ কত কার্যদিবসে ফেরত দেওয়া হয়?",
+    "gold_answer": "১২ কার্যদিবস",
+    "gold_documents": [
+      "bn_finance.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q051",
+    "question": "কত ক্রেডিটের বেশি ক্রয়ে বিভাগীয় প্রধানের অনুমোদন লাগে?",
+    "gold_answer": "৭৫০ কাল্পনিক ক্রেডিট",
+    "gold_documents": [
+      "bn_finance.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q052",
+    "question": "How quickly are new hire accounts provisioned?",
+    "gold_answer": "two business days",
+    "gold_documents": [
+      "onboarding.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q053",
+    "question": "When is employee orientation held?",
+    "gold_answer": "first working day",
+    "gold_documents": [
+      "onboarding.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q054",
+    "question": "What is the length of standard probation?",
+    "gold_answer": "100 calendar days",
+    "gold_documents": [
+      "onboarding.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q055",
+    "question": "Who escorts guests in restricted areas?",
+    "gold_answer": "a host",
+    "gold_documents": [
+      "facilities.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q056",
+    "question": "What is the acknowledgement deadline for routine maintenance requests?",
+    "gold_answer": "one business day",
+    "gold_documents": [
+      "facilities.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q057",
+    "question": "How far in advance can meeting rooms be booked?",
+    "gold_answer": "14 calendar days",
+    "gold_documents": [
+      "facilities.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q058",
+    "question": "Which team owns Identity Gateway?",
+    "gold_answer": "Security",
+    "gold_documents": [
+      "service_catalog.csv"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q059",
+    "question": "What uptime is targeted for Billing Hub?",
+    "gold_answer": "99.8%",
+    "gold_documents": [
+      "service_catalog.csv"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q060",
+    "question": "Which support tier applies to Document Portal?",
+    "gold_answer": "Standard",
+    "gold_documents": [
+      "service_catalog.csv"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q061",
+    "question": "Who is responsible for Data Warehouse?",
+    "gold_answer": "Analytics",
+    "gold_documents": [
+      "service_catalog.csv"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q062",
+    "question": "How many days of annual leave are allowed, and how long is probation?",
+    "gold_answer": "20 paid working days; 100 calendar days",
+    "gold_documents": [
+      "hr_leave.txt",
+      "onboarding.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q063",
+    "question": "What are the urgent outage response target and backup retention period?",
+    "gold_answer": "45 minutes; 35 days",
+    "gold_documents": [
+      "support_playbook.pdf",
+      "business_continuity.pdf"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "id": "q064",
+    "question": "কর্মীর বার্ষিক ছুটি এবং ডিভাইস হারানোর রিপোর্টের সময়সীমা কত?",
+    "gold_answer": "২০ কার্যদিবস; ৬০ মিনিট",
+    "gold_documents": [
+      "bn_hr.txt",
+      "bn_security.txt"
+    ],
+    "language": "bn",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q065",
+    "question": "How often are access reviews and sensitive vendor reassessments?",
+    "gold_answer": "90 days; 12 months",
+    "gold_documents": [
+      "identity_access.docx",
+      "vendor_management.txt"
+    ],
+    "language": "en",
+    "answerable": true,
+    "split": "dev"
+  },
+  {
+    "id": "q066",
+    "question": "What is the employee cafeteria menu for tomorrow?",
+    "gold_answer": null,
+    "gold_documents": [],
+    "language": "en",
+    "answerable": false,
+    "split": "test"
+  },
+  {
+    "id": "q067",
+    "question": "What is the CEO's birthday?",
+    "gold_answer": null,
+    "gold_documents": [],
+    "language": "en",
+    "answerable": false,
+    "split": "test"
+  },
+  {
+    "id": "q068",
+    "question": "What is the Tokyo office street address?",
+    "gold_answer": null,
+    "gold_documents": [],
+    "language": "en",
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q069",
+    "question": "What is the company dental insurance deductible?",
+    "gold_answer": null,
+    "gold_documents": [],
+    "language": "en",
+    "answerable": false,
+    "split": "test"
+  },
+  {
+    "id": "q070",
+    "question": "কোম্পানির প্রতিষ্ঠাতার জন্মদিন কবে?",
+    "gold_answer": null,
+    "gold_documents": [],
+    "language": "bn",
+    "answerable": false,
+    "split": "test"
+  },
+  {
+    "id": "q071",
+    "question": "আজ দুপুরে ক্যান্টিনে কী খাবার থাকবে?",
+    "gold_answer": null,
+    "gold_documents": [],
+    "language": "bn",
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q072",
+    "question": "What is the price of a flight to Antarctica?",
+    "gold_answer": null,
+    "gold_documents": [],
+    "language": "en",
+    "answerable": false,
+    "split": "dev"
+  },
+  {
+    "id": "q073",
+    "question": "What is the maternity leave entitlement?",
+    "gold_answer": null,
+    "gold_documents": [],
+    "language": "en",
+    "answerable": false,
+    "split": "test"
+  }
+]

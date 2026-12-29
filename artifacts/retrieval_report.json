@@ -1,0 +1,5286 @@
+{
+  "dev": [
+    {
+      "method": "hash",
+      "split": "dev",
+      "top_k": 4,
+      "questions": 19,
+      "recall_at_k": 0.8438,
+      "document_precision_at_k": 0.5208,
+      "mrr": 0.875,
+      "hit_rate": 0.875,
+      "negative_no_retrieval_rate": 0.3333,
+      "mean_latency_ms": 0.188
+    },
+    {
+      "method": "bm25",
+      "split": "dev",
+      "top_k": 4,
+      "questions": 19,
+      "recall_at_k": 1.0,
+      "document_precision_at_k": 0.4427,
+      "mrr": 0.9531,
+      "hit_rate": 1.0,
+      "negative_no_retrieval_rate": 1.0,
+      "mean_latency_ms": 0.322
+    },
+    {
+      "method": "hybrid_hash",
+      "split": "dev",
+      "top_k": 4,
+      "questions": 19,
+      "recall_at_k": 0.9062,
+      "document_precision_at_k": 0.375,
+      "mrr": 0.8958,
+      "hit_rate": 0.9375,
+      "negative_no_retrieval_rate": 0.3333,
+      "mean_latency_ms": 0.632
+    },
+    {
+      "method": "semantic",
+      "split": "dev",
+      "top_k": 4,
+      "questions": 19,
+      "recall_at_k": 1.0,
+      "document_precision_at_k": 0.5156,
+      "mrr": 1.0,
+      "hit_rate": 1.0,
+      "negative_no_retrieval_rate": 1.0,
+      "mean_latency_ms": 0.089
+    },
+    {
+      "method": "hybrid_semantic",
+      "split": "dev",
+      "top_k": 4,
+      "questions": 19,
+      "recall_at_k": 1.0,
+      "document_precision_at_k": 0.401,
+      "mrr": 1.0,
+      "hit_rate": 1.0,
+      "negative_no_retrieval_rate": 1.0,
+      "mean_latency_ms": 0.505
+    }
+  ],
+  "test": [
+    {
+      "method": "hash",
+      "split": "test",
+      "top_k": 4,
+      "questions": 54,
+      "recall_at_k": 0.8776,
+      "document_precision_at_k": 0.5561,
+      "mrr": 0.8061,
+      "hit_rate": 0.8776,
+      "negative_no_retrieval_rate": 0.4,
+      "mean_latency_ms": 0.165
+    },
+    {
+      "method": "bm25",
+      "split": "test",
+      "top_k": 4,
+      "questions": 54,
+      "recall_at_k": 0.9796,
+      "document_precision_at_k": 0.5,
+      "mrr": 0.9694,
+      "hit_rate": 0.9796,
+      "negative_no_retrieval_rate": 0.0,
+      "mean_latency_ms": 0.363
+    },
+    {
+      "method": "hybrid_hash",
+      "split": "test",
+      "top_k": 4,
+      "questions": 54,
+      "recall_at_k": 0.9796,
+      "document_precision_at_k": 0.4643,
+      "mrr": 0.9014,
+      "hit_rate": 0.9796,
+      "negative_no_retrieval_rate": 0.0,
+      "mean_latency_ms": 0.64
+    },
+    {
+      "method": "semantic",
+      "split": "test",
+      "top_k": 4,
+      "questions": 54,
+      "recall_at_k": 1.0,
+      "document_precision_at_k": 0.5952,
+      "mrr": 1.0,
+      "hit_rate": 1.0,
+      "negative_no_retrieval_rate": 1.0,
+      "mean_latency_ms": 0.12
+    },
+    {
+      "method": "hybrid_semantic",
+      "split": "test",
+      "top_k": 4,
+      "questions": 54,
+      "recall_at_k": 1.0,
+      "document_precision_at_k": 0.4456,
+      "mrr": 0.9847,
+      "hit_rate": 1.0,
+      "negative_no_retrieval_rate": 0.0,
+      "mean_latency_ms": 0.446
+    }
+  ],
+  "configuration": {
+    "top_k": 4,
+    "hash_threshold": 0.14,
+    "semantic_threshold": 0.8,
+    "semantic_model": "intfloat/multilingual-e5-small"
+  },
+  "details": {
+    "hash": [
+      {
+        "id": "q001",
+        "question": "How much paid vacation does a permanent employee get each year?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.22
+      },
+      {
+        "id": "q002",
+        "question": "At what point is a medical certificate required for absence?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [],
+        "answerable": true,
+        "language": "en",
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q003",
+        "question": "What are the core collaboration hours?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "hr_leave.txt",
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q004",
+        "question": "How many work-from-home days are allowed weekly after probation?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "remote_work.txt",
+          "privacy_policy.txt",
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.21
+      },
+      {
+        "id": "q005",
+        "question": "What is required to access internal apps remotely?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "identity_access.docx",
+          "onboarding.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.21
+      },
+      {
+        "id": "q007",
+        "question": "How quickly should the security team acknowledge a critical incident?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "security_incidents.txt",
+          "service_catalog.csv",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.19
+      },
+      {
+        "id": "q009",
+        "question": "How frequently is security awareness refreshed?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "security_incidents.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.22
+      },
+      {
+        "id": "q010",
+        "question": "What minimum password length is mandated?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [],
+        "answerable": true,
+        "language": "en",
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.15
+      },
+      {
+        "id": "q011",
+        "question": "How often are permissions reviewed?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [],
+        "answerable": true,
+        "language": "en",
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.41
+      },
+      {
+        "id": "q012",
+        "question": "When should a departing employee's accounts be disabled?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx",
+          "onboarding.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.16
+      },
+      {
+        "id": "q013",
+        "question": "When is normal customer support open?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "support_playbook.pdf",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.22
+      },
+      {
+        "id": "q014",
+        "question": "What is the initial response target for an urgent outage?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.17
+      },
+      {
+        "id": "q015",
+        "question": "How often are customers updated during urgent outages?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.2
+      },
+      {
+        "id": "q016",
+        "question": "How long does the free trial run?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.14
+      },
+      {
+        "id": "q017",
+        "question": "How long does billing take to review refunds?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "quality_testing.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.16
+      },
+      {
+        "id": "q020",
+        "question": "What sequence of rollout percentages is used?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q021",
+        "question": "What error threshold triggers a rollback after release?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.15
+      },
+      {
+        "id": "q022",
+        "question": "For how long are database backup copies kept?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q023",
+        "question": "What is the target time to restore service?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "support_playbook.pdf",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q024",
+        "question": "Where is the emergency coordination location?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.11
+      },
+      {
+        "id": "q027",
+        "question": "What safeguards are mandatory for exporting customer data?",
+        "gold_documents": [
+          "privacy_policy.txt"
+        ],
+        "retrieved_documents": [
+          "privacy_policy.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q030",
+        "question": "When must newly delivered hardware be inventoried?",
+        "gold_documents": [
+          "procurement.docx"
+        ],
+        "retrieved_documents": [],
+        "answerable": true,
+        "language": "en",
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.1
+      },
+      {
+        "id": "q031",
+        "question": "What annual education budget is provided to employees?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q032",
+        "question": "How soon must new staff finish security awareness training?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q033",
+        "question": "How frequently are mentoring sessions scheduled?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "privacy_policy.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.26
+      },
+      {
+        "id": "q034",
+        "question": "By when should expense receipts be submitted?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q035",
+        "question": "What is the reimbursement timeline for domestic claims?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.2
+      },
+      {
+        "id": "q036",
+        "question": "Who must approve international business travel?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q037",
+        "question": "Which tests are mandatory for release candidates?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.16
+      },
+      {
+        "id": "q038",
+        "question": "When must a high-priority defect get an owner?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.21
+      },
+      {
+        "id": "q039",
+        "question": "How frequently are quality metrics reviewed?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q041",
+        "question": "How far before expiry does contract renewal review begin?",
+        "gold_documents": [
+          "vendor_management.txt"
+        ],
+        "retrieved_documents": [
+          "vendor_management.txt",
+          "procurement.docx",
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.15
+      },
+      {
+        "id": "q043",
+        "question": "পূর্ণকালীন কর্মীদের বছরে বেতনসহ ছুটি কত দিন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.15
+      },
+      {
+        "id": "q044",
+        "question": "অসুস্থতার ছুটির জন্য কয় দিন অনুপস্থিত হলে সনদ লাগবে?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt",
+          "facilities.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.16
+      },
+      {
+        "id": "q045",
+        "question": "দলের সহযোগিতার মূল সময় কখন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.11
+      },
+      {
+        "id": "q047",
+        "question": "গুরুতর নিরাপত্তা ঘটনার প্রাথমিক সাড়া কত সময়ের মধ্যে?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_security.txt",
+          "bn_finance.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.27
+      },
+      {
+        "id": "q048",
+        "question": "কত দিন পরপর অ্যাক্সেস পর্যালোচনা হয়?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.14
+      },
+      {
+        "id": "q049",
+        "question": "ব্যবসায়িক খরচের রসিদ কত দিনের মধ্যে দাখিল করতে হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.23
+      },
+      {
+        "id": "q050",
+        "question": "অনুমোদিত দেশীয় খরচ কত কার্যদিবসে ফেরত দেওয়া হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.14
+      },
+      {
+        "id": "q051",
+        "question": "কত ক্রেডিটের বেশি ক্রয়ে বিভাগীয় প্রধানের অনুমোদন লাগে?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.25
+      },
+      {
+        "id": "q052",
+        "question": "How quickly are new hire accounts provisioned?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "onboarding.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.17
+      },
+      {
+        "id": "q053",
+        "question": "When is employee orientation held?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.11
+      },
+      {
+        "id": "q054",
+        "question": "What is the length of standard probation?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.11
+      },
+      {
+        "id": "q056",
+        "question": "What is the acknowledgement deadline for routine maintenance requests?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q057",
+        "question": "How far in advance can meeting rooms be booked?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.11
+      },
+      {
+        "id": "q058",
+        "question": "Which team owns Identity Gateway?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.11
+      },
+      {
+        "id": "q059",
+        "question": "What uptime is targeted for Billing Hub?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.43
+      },
+      {
+        "id": "q061",
+        "question": "Who is responsible for Data Warehouse?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "onboarding.txt",
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.16
+      },
+      {
+        "id": "q063",
+        "question": "What are the urgent outage response target and backup retention period?",
+        "gold_documents": [
+          "support_playbook.pdf",
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.15
+      },
+      {
+        "id": "q066",
+        "question": "What is the employee cafeteria menu for tomorrow?",
+        "gold_documents": [],
+        "retrieved_documents": [],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q067",
+        "question": "What is the CEO's birthday?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "hr_leave.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.1
+      },
+      {
+        "id": "q069",
+        "question": "What is the company dental insurance deductible?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "remote_work.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.17
+      },
+      {
+        "id": "q070",
+        "question": "কোম্পানির প্রতিষ্ঠাতার জন্মদিন কবে?",
+        "gold_documents": [],
+        "retrieved_documents": [],
+        "answerable": false,
+        "language": "bn",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q073",
+        "question": "What is the maternity leave entitlement?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "hr_leave.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.11
+      }
+    ],
+    "bm25": [
+      {
+        "id": "q001",
+        "question": "How much paid vacation does a permanent employee get each year?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "learning_policy.txt",
+          "security_incidents.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.51
+      },
+      {
+        "id": "q002",
+        "question": "At what point is a medical certificate required for absence?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "vendor_management.txt",
+          "business_continuity.pdf",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.31
+      },
+      {
+        "id": "q003",
+        "question": "What are the core collaboration hours?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "quality_testing.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.35
+      },
+      {
+        "id": "q004",
+        "question": "How many work-from-home days are allowed weekly after probation?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "onboarding.txt",
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.51
+      },
+      {
+        "id": "q005",
+        "question": "What is required to access internal apps remotely?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.35
+      },
+      {
+        "id": "q007",
+        "question": "How quickly should the security team acknowledge a critical incident?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "security_incidents.txt",
+          "service_catalog.csv",
+          "facilities.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.39
+      },
+      {
+        "id": "q009",
+        "question": "How frequently is security awareness refreshed?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "security_incidents.txt",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.25
+      },
+      {
+        "id": "q010",
+        "question": "What minimum password length is mandated?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.22
+      },
+      {
+        "id": "q011",
+        "question": "How often are permissions reviewed?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "billing_policy.txt",
+          "privacy_policy.txt",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.22
+      },
+      {
+        "id": "q012",
+        "question": "When should a departing employee's accounts be disabled?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx",
+          "onboarding.txt",
+          "billing_policy.txt",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.31
+      },
+      {
+        "id": "q013",
+        "question": "When is normal customer support open?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "service_catalog.csv",
+          "security_incidents.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.24
+      },
+      {
+        "id": "q014",
+        "question": "What is the initial response target for an urgent outage?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "security_incidents.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.28
+      },
+      {
+        "id": "q015",
+        "question": "How often are customers updated during urgent outages?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.94
+      },
+      {
+        "id": "q016",
+        "question": "How long does the free trial run?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.33
+      },
+      {
+        "id": "q017",
+        "question": "How long does billing take to review refunds?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "quality_testing.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.44
+      },
+      {
+        "id": "q020",
+        "question": "What sequence of rollout percentages is used?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx",
+          "business_continuity.pdf",
+          "remote_work.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.25
+      },
+      {
+        "id": "q021",
+        "question": "What error threshold triggers a rollback after release?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.57
+      },
+      {
+        "id": "q022",
+        "question": "For how long are database backup copies kept?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 1.7
+      },
+      {
+        "id": "q023",
+        "question": "What is the target time to restore service?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "support_playbook.pdf",
+          "facilities.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.16
+      },
+      {
+        "id": "q024",
+        "question": "Where is the emergency coordination location?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.11
+      },
+      {
+        "id": "q027",
+        "question": "What safeguards are mandatory for exporting customer data?",
+        "gold_documents": [
+          "privacy_policy.txt"
+        ],
+        "retrieved_documents": [
+          "privacy_policy.txt",
+          "quality_testing.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.17
+      },
+      {
+        "id": "q030",
+        "question": "When must newly delivered hardware be inventoried?",
+        "gold_documents": [
+          "procurement.docx"
+        ],
+        "retrieved_documents": [
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q031",
+        "question": "What annual education budget is provided to employees?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "learning_policy.txt",
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.21
+      },
+      {
+        "id": "q032",
+        "question": "How soon must new staff finish security awareness training?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "security_incidents.txt",
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.22
+      },
+      {
+        "id": "q033",
+        "question": "How frequently are mentoring sessions scheduled?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q034",
+        "question": "By when should expense receipts be submitted?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "procurement.docx",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q035",
+        "question": "What is the reimbursement timeline for domestic claims?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.14
+      },
+      {
+        "id": "q036",
+        "question": "Who must approve international business travel?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.14
+      },
+      {
+        "id": "q037",
+        "question": "Which tests are mandatory for release candidates?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.3
+      },
+      {
+        "id": "q038",
+        "question": "When must a high-priority defect get an owner?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "service_catalog.csv",
+          "support_playbook.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.21
+      },
+      {
+        "id": "q039",
+        "question": "How frequently are quality metrics reviewed?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.14
+      },
+      {
+        "id": "q041",
+        "question": "How far before expiry does contract renewal review begin?",
+        "gold_documents": [
+          "vendor_management.txt"
+        ],
+        "retrieved_documents": [
+          "vendor_management.txt",
+          "engineering_release.docx",
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.24
+      },
+      {
+        "id": "q043",
+        "question": "পূর্ণকালীন কর্মীদের বছরে বেতনসহ ছুটি কত দিন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.19
+      },
+      {
+        "id": "q044",
+        "question": "অসুস্থতার ছুটির জন্য কয় দিন অনুপস্থিত হলে সনদ লাগবে?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.28
+      },
+      {
+        "id": "q045",
+        "question": "দলের সহযোগিতার মূল সময় কখন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.13
+      },
+      {
+        "id": "q047",
+        "question": "গুরুতর নিরাপত্তা ঘটনার প্রাথমিক সাড়া কত সময়ের মধ্যে?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_security.txt",
+          "bn_finance.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.22
+      },
+      {
+        "id": "q048",
+        "question": "কত দিন পরপর অ্যাক্সেস পর্যালোচনা হয়?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_security.txt",
+          "bn_finance.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.16
+      },
+      {
+        "id": "q049",
+        "question": "ব্যবসায়িক খরচের রসিদ কত দিনের মধ্যে দাখিল করতে হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_hr.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.31
+      },
+      {
+        "id": "q050",
+        "question": "অনুমোদিত দেশীয় খরচ কত কার্যদিবসে ফেরত দেওয়া হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.36
+      },
+      {
+        "id": "q051",
+        "question": "কত ক্রেডিটের বেশি ক্রয়ে বিভাগীয় প্রধানের অনুমোদন লাগে?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_security.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 1.65
+      },
+      {
+        "id": "q052",
+        "question": "How quickly are new hire accounts provisioned?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "learning_policy.txt",
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.3
+      },
+      {
+        "id": "q053",
+        "question": "When is employee orientation held?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "learning_policy.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.22
+      },
+      {
+        "id": "q054",
+        "question": "What is the length of standard probation?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "service_catalog.csv",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.21
+      },
+      {
+        "id": "q056",
+        "question": "What is the acknowledgement deadline for routine maintenance requests?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "privacy_policy.txt",
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 1.38
+      },
+      {
+        "id": "q057",
+        "question": "How far in advance can meeting rooms be booked?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.3
+      },
+      {
+        "id": "q058",
+        "question": "Which team owns Identity Gateway?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "identity_access.docx",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.25
+      },
+      {
+        "id": "q059",
+        "question": "What uptime is targeted for Billing Hub?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.29
+      },
+      {
+        "id": "q061",
+        "question": "Who is responsible for Data Warehouse?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "onboarding.txt",
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.19
+      },
+      {
+        "id": "q063",
+        "question": "What are the urgent outage response target and backup retention period?",
+        "gold_documents": [
+          "support_playbook.pdf",
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "support_playbook.pdf",
+          "security_incidents.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.37
+      },
+      {
+        "id": "q066",
+        "question": "What is the employee cafeteria menu for tomorrow?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "learning_policy.txt",
+          "identity_access.docx",
+          "hr_leave.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 1.32
+      },
+      {
+        "id": "q067",
+        "question": "What is the CEO's birthday?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "identity_access.docx"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.2
+      },
+      {
+        "id": "q069",
+        "question": "What is the company dental insurance deductible?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "procurement.docx",
+          "vendor_management.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.25
+      },
+      {
+        "id": "q070",
+        "question": "কোম্পানির প্রতিষ্ঠাতার জন্মদিন কবে?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "bn_security.txt"
+        ],
+        "answerable": false,
+        "language": "bn",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.2
+      },
+      {
+        "id": "q073",
+        "question": "What is the maternity leave entitlement?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "hr_leave.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.22
+      }
+    ],
+    "hybrid_hash": [
+      {
+        "id": "q001",
+        "question": "How much paid vacation does a permanent employee get each year?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "learning_policy.txt",
+          "security_incidents.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.68
+      },
+      {
+        "id": "q002",
+        "question": "At what point is a medical certificate required for absence?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "vendor_management.txt",
+          "business_continuity.pdf",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.47
+      },
+      {
+        "id": "q003",
+        "question": "What are the core collaboration hours?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "business_continuity.pdf",
+          "support_playbook.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.37
+      },
+      {
+        "id": "q004",
+        "question": "How many work-from-home days are allowed weekly after probation?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "remote_work.txt",
+          "privacy_policy.txt",
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.61
+      },
+      {
+        "id": "q005",
+        "question": "What is required to access internal apps remotely?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.54
+      },
+      {
+        "id": "q007",
+        "question": "How quickly should the security team acknowledge a critical incident?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "security_incidents.txt",
+          "service_catalog.csv",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.53
+      },
+      {
+        "id": "q009",
+        "question": "How frequently is security awareness refreshed?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "security_incidents.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.45
+      },
+      {
+        "id": "q010",
+        "question": "What minimum password length is mandated?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.37
+      },
+      {
+        "id": "q011",
+        "question": "How often are permissions reviewed?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "billing_policy.txt",
+          "privacy_policy.txt",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 0.0,
+        "precision": 0.0,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.36
+      },
+      {
+        "id": "q012",
+        "question": "When should a departing employee's accounts be disabled?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx",
+          "onboarding.txt",
+          "billing_policy.txt",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.44
+      },
+      {
+        "id": "q013",
+        "question": "When is normal customer support open?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "support_playbook.pdf",
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.44
+      },
+      {
+        "id": "q014",
+        "question": "What is the initial response target for an urgent outage?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "security_incidents.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.46
+      },
+      {
+        "id": "q015",
+        "question": "How often are customers updated during urgent outages?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.5
+      },
+      {
+        "id": "q016",
+        "question": "How long does the free trial run?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.36
+      },
+      {
+        "id": "q017",
+        "question": "How long does billing take to review refunds?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "quality_testing.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.46
+      },
+      {
+        "id": "q020",
+        "question": "What sequence of rollout percentages is used?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx",
+          "business_continuity.pdf",
+          "remote_work.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.39
+      },
+      {
+        "id": "q021",
+        "question": "What error threshold triggers a rollback after release?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.53
+      },
+      {
+        "id": "q022",
+        "question": "For how long are database backup copies kept?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 2.47
+      },
+      {
+        "id": "q023",
+        "question": "What is the target time to restore service?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "service_catalog.csv",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.3333333333333333,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.42
+      },
+      {
+        "id": "q024",
+        "question": "Where is the emergency coordination location?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.37
+      },
+      {
+        "id": "q027",
+        "question": "What safeguards are mandatory for exporting customer data?",
+        "gold_documents": [
+          "privacy_policy.txt"
+        ],
+        "retrieved_documents": [
+          "privacy_policy.txt",
+          "service_catalog.csv",
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.47
+      },
+      {
+        "id": "q030",
+        "question": "When must newly delivered hardware be inventoried?",
+        "gold_documents": [
+          "procurement.docx"
+        ],
+        "retrieved_documents": [
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 2.06
+      },
+      {
+        "id": "q031",
+        "question": "What annual education budget is provided to employees?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "remote_work.txt",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.3333333333333333,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.48
+      },
+      {
+        "id": "q032",
+        "question": "How soon must new staff finish security awareness training?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "privacy_policy.txt",
+          "security_incidents.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.54
+      },
+      {
+        "id": "q033",
+        "question": "How frequently are mentoring sessions scheduled?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "privacy_policy.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.39
+      },
+      {
+        "id": "q034",
+        "question": "By when should expense receipts be submitted?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "identity_access.docx",
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.38
+      },
+      {
+        "id": "q035",
+        "question": "What is the reimbursement timeline for domestic claims?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.4
+      },
+      {
+        "id": "q036",
+        "question": "Who must approve international business travel?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.41
+      },
+      {
+        "id": "q037",
+        "question": "Which tests are mandatory for release candidates?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.4
+      },
+      {
+        "id": "q038",
+        "question": "When must a high-priority defect get an owner?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.76
+      },
+      {
+        "id": "q039",
+        "question": "How frequently are quality metrics reviewed?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.41
+      },
+      {
+        "id": "q041",
+        "question": "How far before expiry does contract renewal review begin?",
+        "gold_documents": [
+          "vendor_management.txt"
+        ],
+        "retrieved_documents": [
+          "vendor_management.txt",
+          "procurement.docx",
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.58
+      },
+      {
+        "id": "q043",
+        "question": "পূর্ণকালীন কর্মীদের বছরে বেতনসহ ছুটি কত দিন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.91
+      },
+      {
+        "id": "q044",
+        "question": "অসুস্থতার ছুটির জন্য কয় দিন অনুপস্থিত হলে সনদ লাগবে?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt",
+          "facilities.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 2.73
+      },
+      {
+        "id": "q045",
+        "question": "দলের সহযোগিতার মূল সময় কখন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.4
+      },
+      {
+        "id": "q047",
+        "question": "গুরুতর নিরাপত্তা ঘটনার প্রাথমিক সাড়া কত সময়ের মধ্যে?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_security.txt",
+          "bn_finance.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.59
+      },
+      {
+        "id": "q048",
+        "question": "কত দিন পরপর অ্যাক্সেস পর্যালোচনা হয়?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_security.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.46
+      },
+      {
+        "id": "q049",
+        "question": "ব্যবসায়িক খরচের রসিদ কত দিনের মধ্যে দাখিল করতে হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_hr.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.64
+      },
+      {
+        "id": "q050",
+        "question": "অনুমোদিত দেশীয় খরচ কত কার্যদিবসে ফেরত দেওয়া হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.62
+      },
+      {
+        "id": "q051",
+        "question": "কত ক্রেডিটের বেশি ক্রয়ে বিভাগীয় প্রধানের অনুমোদন লাগে?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_security.txt",
+          "learning_policy.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.58
+      },
+      {
+        "id": "q052",
+        "question": "How quickly are new hire accounts provisioned?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "onboarding.txt",
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 0.5,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 2.51
+      },
+      {
+        "id": "q053",
+        "question": "When is employee orientation held?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "learning_policy.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.34
+      },
+      {
+        "id": "q054",
+        "question": "What is the length of standard probation?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "service_catalog.csv",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.35
+      },
+      {
+        "id": "q056",
+        "question": "What is the acknowledgement deadline for routine maintenance requests?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "privacy_policy.txt",
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.45
+      },
+      {
+        "id": "q057",
+        "question": "How far in advance can meeting rooms be booked?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.42
+      },
+      {
+        "id": "q058",
+        "question": "Which team owns Identity Gateway?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "identity_access.docx",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.4
+      },
+      {
+        "id": "q059",
+        "question": "What uptime is targeted for Billing Hub?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.4
+      },
+      {
+        "id": "q061",
+        "question": "Who is responsible for Data Warehouse?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "onboarding.txt",
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.9
+      },
+      {
+        "id": "q063",
+        "question": "What are the urgent outage response target and backup retention period?",
+        "gold_documents": [
+          "support_playbook.pdf",
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "support_playbook.pdf",
+          "security_incidents.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 1.62
+      },
+      {
+        "id": "q066",
+        "question": "What is the employee cafeteria menu for tomorrow?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "learning_policy.txt",
+          "identity_access.docx",
+          "hr_leave.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.4
+      },
+      {
+        "id": "q067",
+        "question": "What is the CEO's birthday?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "hr_leave.txt",
+          "identity_access.docx"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.35
+      },
+      {
+        "id": "q069",
+        "question": "What is the company dental insurance deductible?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "procurement.docx",
+          "vendor_management.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.35
+      },
+      {
+        "id": "q070",
+        "question": "কোম্পানির প্রতিষ্ঠাতার জন্মদিন কবে?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "bn_security.txt"
+        ],
+        "answerable": false,
+        "language": "bn",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.32
+      },
+      {
+        "id": "q073",
+        "question": "What is the maternity leave entitlement?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "hr_leave.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.34
+      }
+    ],
+    "semantic": [
+      {
+        "id": "q001",
+        "question": "How much paid vacation does a permanent employee get each year?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.12
+      },
+      {
+        "id": "q002",
+        "question": "At what point is a medical certificate required for absence?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q003",
+        "question": "What are the core collaboration hours?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q004",
+        "question": "How many work-from-home days are allowed weekly after probation?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "onboarding.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q005",
+        "question": "What is required to access internal apps remotely?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "identity_access.docx",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q007",
+        "question": "How quickly should the security team acknowledge a critical incident?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "security_incidents.txt",
+          "bn_security.txt",
+          "quality_testing.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q009",
+        "question": "How frequently is security awareness refreshed?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "security_incidents.txt",
+          "learning_policy.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "q010",
+        "question": "What minimum password length is mandated?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.04
+      },
+      {
+        "id": "q011",
+        "question": "How often are permissions reviewed?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx",
+          "vendor_management.txt",
+          "privacy_policy.txt",
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 1.12
+      },
+      {
+        "id": "q012",
+        "question": "When should a departing employee's accounts be disabled?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx",
+          "onboarding.txt",
+          "security_incidents.txt",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.11
+      },
+      {
+        "id": "q013",
+        "question": "When is normal customer support open?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "service_catalog.csv",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "q014",
+        "question": "What is the initial response target for an urgent outage?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "q015",
+        "question": "How often are customers updated during urgent outages?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "service_catalog.csv",
+          "facilities.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q016",
+        "question": "How long does the free trial run?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q017",
+        "question": "How long does billing take to review refunds?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "travel_expenses.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "q020",
+        "question": "What sequence of rollout percentages is used?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "q021",
+        "question": "What error threshold triggers a rollback after release?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx",
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "q022",
+        "question": "For how long are database backup copies kept?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "q023",
+        "question": "What is the target time to restore service?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "support_playbook.pdf",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q024",
+        "question": "Where is the emergency coordination location?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q027",
+        "question": "What safeguards are mandatory for exporting customer data?",
+        "gold_documents": [
+          "privacy_policy.txt"
+        ],
+        "retrieved_documents": [
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.09
+      },
+      {
+        "id": "q030",
+        "question": "When must newly delivered hardware be inventoried?",
+        "gold_documents": [
+          "procurement.docx"
+        ],
+        "retrieved_documents": [
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q031",
+        "question": "What annual education budget is provided to employees?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q032",
+        "question": "How soon must new staff finish security awareness training?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "security_incidents.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q033",
+        "question": "How frequently are mentoring sessions scheduled?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q034",
+        "question": "By when should expense receipts be submitted?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "procurement.docx",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q035",
+        "question": "What is the reimbursement timeline for domestic claims?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "billing_policy.txt",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q036",
+        "question": "Who must approve international business travel?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q037",
+        "question": "Which tests are mandatory for release candidates?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q038",
+        "question": "When must a high-priority defect get an owner?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "support_playbook.pdf",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "q039",
+        "question": "How frequently are quality metrics reviewed?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q041",
+        "question": "How far before expiry does contract renewal review begin?",
+        "gold_documents": [
+          "vendor_management.txt"
+        ],
+        "retrieved_documents": [
+          "vendor_management.txt",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q043",
+        "question": "পূর্ণকালীন কর্মীদের বছরে বেতনসহ ছুটি কত দিন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q044",
+        "question": "অসুস্থতার ছুটির জন্য কয় দিন অনুপস্থিত হলে সনদ লাগবে?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt",
+          "hr_leave.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q045",
+        "question": "দলের সহযোগিতার মূল সময় কখন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 2.11
+      },
+      {
+        "id": "q047",
+        "question": "গুরুতর নিরাপত্তা ঘটনার প্রাথমিক সাড়া কত সময়ের মধ্যে?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_security.txt",
+          "security_incidents.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.09
+      },
+      {
+        "id": "q048",
+        "question": "কত দিন পরপর অ্যাক্সেস পর্যালোচনা হয়?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_security.txt",
+          "bn_finance.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "q049",
+        "question": "ব্যবসায়িক খরচের রসিদ কত দিনের মধ্যে দাখিল করতে হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "q050",
+        "question": "অনুমোদিত দেশীয় খরচ কত কার্যদিবসে ফেরত দেওয়া হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q051",
+        "question": "কত ক্রেডিটের বেশি ক্রয়ে বিভাগীয় প্রধানের অনুমোদন লাগে?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "procurement.docx",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "q052",
+        "question": "How quickly are new hire accounts provisioned?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "learning_policy.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.09
+      },
+      {
+        "id": "q053",
+        "question": "When is employee orientation held?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "q054",
+        "question": "What is the length of standard probation?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q056",
+        "question": "What is the acknowledgement deadline for routine maintenance requests?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "vendor_management.txt",
+          "privacy_policy.txt",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q057",
+        "question": "How far in advance can meeting rooms be booked?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q058",
+        "question": "Which team owns Identity Gateway?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q059",
+        "question": "What uptime is targeted for Billing Hub?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q061",
+        "question": "Who is responsible for Data Warehouse?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "q063",
+        "question": "What are the urgent outage response target and backup retention period?",
+        "gold_documents": [
+          "support_playbook.pdf",
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.07
+      },
+      {
+        "id": "q066",
+        "question": "What is the employee cafeteria menu for tomorrow?",
+        "gold_documents": [],
+        "retrieved_documents": [],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.03
+      },
+      {
+        "id": "q067",
+        "question": "What is the CEO's birthday?",
+        "gold_documents": [],
+        "retrieved_documents": [],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.03
+      },
+      {
+        "id": "q069",
+        "question": "What is the company dental insurance deductible?",
+        "gold_documents": [],
+        "retrieved_documents": [],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.03
+      },
+      {
+        "id": "q070",
+        "question": "কোম্পানির প্রতিষ্ঠাতার জন্মদিন কবে?",
+        "gold_documents": [],
+        "retrieved_documents": [],
+        "answerable": false,
+        "language": "bn",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.03
+      },
+      {
+        "id": "q073",
+        "question": "What is the maternity leave entitlement?",
+        "gold_documents": [],
+        "retrieved_documents": [],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 1,
+        "latency_ms": 0.03
+      }
+    ],
+    "hybrid_semantic": [
+      {
+        "id": "q001",
+        "question": "How much paid vacation does a permanent employee get each year?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "learning_policy.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 2.65
+      },
+      {
+        "id": "q002",
+        "question": "At what point is a medical certificate required for absence?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "identity_access.docx",
+          "vendor_management.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.4
+      },
+      {
+        "id": "q003",
+        "question": "What are the core collaboration hours?",
+        "gold_documents": [
+          "hr_leave.txt"
+        ],
+        "retrieved_documents": [
+          "hr_leave.txt",
+          "business_continuity.pdf",
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.38
+      },
+      {
+        "id": "q004",
+        "question": "How many work-from-home days are allowed weekly after probation?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "onboarding.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.57
+      },
+      {
+        "id": "q005",
+        "question": "What is required to access internal apps remotely?",
+        "gold_documents": [
+          "remote_work.txt"
+        ],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.48
+      },
+      {
+        "id": "q007",
+        "question": "How quickly should the security team acknowledge a critical incident?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "security_incidents.txt",
+          "quality_testing.txt",
+          "facilities.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.48
+      },
+      {
+        "id": "q009",
+        "question": "How frequently is security awareness refreshed?",
+        "gold_documents": [
+          "security_incidents.txt"
+        ],
+        "retrieved_documents": [
+          "security_incidents.txt",
+          "learning_policy.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.36
+      },
+      {
+        "id": "q010",
+        "question": "What minimum password length is mandated?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.31
+      },
+      {
+        "id": "q011",
+        "question": "How often are permissions reviewed?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "privacy_policy.txt",
+          "billing_policy.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 0.25,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.31
+      },
+      {
+        "id": "q012",
+        "question": "When should a departing employee's accounts be disabled?",
+        "gold_documents": [
+          "identity_access.docx"
+        ],
+        "retrieved_documents": [
+          "identity_access.docx",
+          "onboarding.txt",
+          "billing_policy.txt",
+          "security_incidents.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 1.38
+      },
+      {
+        "id": "q013",
+        "question": "When is normal customer support open?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "service_catalog.csv",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.36
+      },
+      {
+        "id": "q014",
+        "question": "What is the initial response target for an urgent outage?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "security_incidents.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.39
+      },
+      {
+        "id": "q015",
+        "question": "How often are customers updated during urgent outages?",
+        "gold_documents": [
+          "support_playbook.pdf"
+        ],
+        "retrieved_documents": [
+          "support_playbook.pdf",
+          "billing_policy.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.43
+      },
+      {
+        "id": "q016",
+        "question": "How long does the free trial run?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.31
+      },
+      {
+        "id": "q017",
+        "question": "How long does billing take to review refunds?",
+        "gold_documents": [
+          "billing_policy.txt"
+        ],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "travel_expenses.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.8
+      },
+      {
+        "id": "q020",
+        "question": "What sequence of rollout percentages is used?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx",
+          "business_continuity.pdf",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.36
+      },
+      {
+        "id": "q021",
+        "question": "What error threshold triggers a rollback after release?",
+        "gold_documents": [
+          "engineering_release.docx"
+        ],
+        "retrieved_documents": [
+          "engineering_release.docx",
+          "quality_testing.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.47
+      },
+      {
+        "id": "q022",
+        "question": "For how long are database backup copies kept?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.38
+      },
+      {
+        "id": "q023",
+        "question": "What is the target time to restore service?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "support_playbook.pdf",
+          "service_catalog.csv",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.38
+      },
+      {
+        "id": "q024",
+        "question": "Where is the emergency coordination location?",
+        "gold_documents": [
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.27
+      },
+      {
+        "id": "q027",
+        "question": "What safeguards are mandatory for exporting customer data?",
+        "gold_documents": [
+          "privacy_policy.txt"
+        ],
+        "retrieved_documents": [
+          "privacy_policy.txt",
+          "quality_testing.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.75
+      },
+      {
+        "id": "q030",
+        "question": "When must newly delivered hardware be inventoried?",
+        "gold_documents": [
+          "procurement.docx"
+        ],
+        "retrieved_documents": [
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.31
+      },
+      {
+        "id": "q031",
+        "question": "What annual education budget is provided to employees?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "hr_leave.txt",
+          "travel_expenses.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.37
+      },
+      {
+        "id": "q032",
+        "question": "How soon must new staff finish security awareness training?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt",
+          "security_incidents.txt",
+          "vendor_management.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.53
+      },
+      {
+        "id": "q033",
+        "question": "How frequently are mentoring sessions scheduled?",
+        "gold_documents": [
+          "learning_policy.txt"
+        ],
+        "retrieved_documents": [
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.3
+      },
+      {
+        "id": "q034",
+        "question": "By when should expense receipts be submitted?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "procurement.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.69
+      },
+      {
+        "id": "q035",
+        "question": "What is the reimbursement timeline for domestic claims?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "billing_policy.txt",
+          "remote_work.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.35
+      },
+      {
+        "id": "q036",
+        "question": "Who must approve international business travel?",
+        "gold_documents": [
+          "travel_expenses.txt"
+        ],
+        "retrieved_documents": [
+          "travel_expenses.txt",
+          "business_continuity.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.38
+      },
+      {
+        "id": "q037",
+        "question": "Which tests are mandatory for release candidates?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.29
+      },
+      {
+        "id": "q038",
+        "question": "When must a high-priority defect get an owner?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "support_playbook.pdf",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.34
+      },
+      {
+        "id": "q039",
+        "question": "How frequently are quality metrics reviewed?",
+        "gold_documents": [
+          "quality_testing.txt"
+        ],
+        "retrieved_documents": [
+          "quality_testing.txt",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.39
+      },
+      {
+        "id": "q041",
+        "question": "How far before expiry does contract renewal review begin?",
+        "gold_documents": [
+          "vendor_management.txt"
+        ],
+        "retrieved_documents": [
+          "vendor_management.txt",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.44
+      },
+      {
+        "id": "q043",
+        "question": "পূর্ণকালীন কর্মীদের বছরে বেতনসহ ছুটি কত দিন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.44
+      },
+      {
+        "id": "q044",
+        "question": "অসুস্থতার ছুটির জন্য কয় দিন অনুপস্থিত হলে সনদ লাগবে?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt",
+          "hr_leave.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.49
+      },
+      {
+        "id": "q045",
+        "question": "দলের সহযোগিতার মূল সময় কখন?",
+        "gold_documents": [
+          "bn_hr.txt"
+        ],
+        "retrieved_documents": [
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.32
+      },
+      {
+        "id": "q047",
+        "question": "গুরুতর নিরাপত্তা ঘটনার প্রাথমিক সাড়া কত সময়ের মধ্যে?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_security.txt",
+          "security_incidents.txt",
+          "bn_finance.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.44
+      },
+      {
+        "id": "q048",
+        "question": "কত দিন পরপর অ্যাক্সেস পর্যালোচনা হয়?",
+        "gold_documents": [
+          "bn_security.txt"
+        ],
+        "retrieved_documents": [
+          "bn_security.txt",
+          "bn_finance.txt",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.34
+      },
+      {
+        "id": "q049",
+        "question": "ব্যবসায়িক খরচের রসিদ কত দিনের মধ্যে দাখিল করতে হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_hr.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.5
+      },
+      {
+        "id": "q050",
+        "question": "অনুমোদিত দেশীয় খরচ কত কার্যদিবসে ফেরত দেওয়া হয়?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_hr.txt",
+          "bn_security.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.42
+      },
+      {
+        "id": "q051",
+        "question": "কত ক্রেডিটের বেশি ক্রয়ে বিভাগীয় প্রধানের অনুমোদন লাগে?",
+        "gold_documents": [
+          "bn_finance.txt"
+        ],
+        "retrieved_documents": [
+          "bn_finance.txt",
+          "bn_security.txt",
+          "procurement.docx",
+          "bn_hr.txt"
+        ],
+        "answerable": true,
+        "language": "bn",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.45
+      },
+      {
+        "id": "q052",
+        "question": "How quickly are new hire accounts provisioned?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "learning_policy.txt",
+          "identity_access.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.33
+      },
+      {
+        "id": "q053",
+        "question": "When is employee orientation held?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "hr_leave.txt",
+          "learning_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.25
+      },
+      {
+        "id": "q054",
+        "question": "What is the length of standard probation?",
+        "gold_documents": [
+          "onboarding.txt"
+        ],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "remote_work.txt",
+          "service_catalog.csv"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.28
+      },
+      {
+        "id": "q056",
+        "question": "What is the acknowledgement deadline for routine maintenance requests?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "privacy_policy.txt",
+          "security_incidents.txt",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.25,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.34
+      },
+      {
+        "id": "q057",
+        "question": "How far in advance can meeting rooms be booked?",
+        "gold_documents": [
+          "facilities.txt"
+        ],
+        "retrieved_documents": [
+          "facilities.txt",
+          "hr_leave.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.3
+      },
+      {
+        "id": "q058",
+        "question": "Which team owns Identity Gateway?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "identity_access.docx",
+          "engineering_release.docx"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.32
+      },
+      {
+        "id": "q059",
+        "question": "What uptime is targeted for Billing Hub?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "billing_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.5,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.28
+      },
+      {
+        "id": "q061",
+        "question": "Who is responsible for Data Warehouse?",
+        "gold_documents": [
+          "service_catalog.csv"
+        ],
+        "retrieved_documents": [
+          "service_catalog.csv",
+          "onboarding.txt",
+          "privacy_policy.txt"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.24
+      },
+      {
+        "id": "q063",
+        "question": "What are the urgent outage response target and backup retention period?",
+        "gold_documents": [
+          "support_playbook.pdf",
+          "business_continuity.pdf"
+        ],
+        "retrieved_documents": [
+          "business_continuity.pdf",
+          "support_playbook.pdf"
+        ],
+        "answerable": true,
+        "language": "en",
+        "recall": 1.0,
+        "precision": 1.0,
+        "rr": 1.0,
+        "hit": 1,
+        "no_results": 0,
+        "latency_ms": 0.44
+      },
+      {
+        "id": "q066",
+        "question": "What is the employee cafeteria menu for tomorrow?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "onboarding.txt",
+          "learning_policy.txt",
+          "identity_access.docx",
+          "hr_leave.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.28
+      },
+      {
+        "id": "q067",
+        "question": "What is the CEO's birthday?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "billing_policy.txt",
+          "identity_access.docx"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.24
+      },
+      {
+        "id": "q069",
+        "question": "What is the company dental insurance deductible?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "remote_work.txt",
+          "procurement.docx",
+          "vendor_management.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.3
+      },
+      {
+        "id": "q070",
+        "question": "কোম্পানির প্রতিষ্ঠাতার জন্মদিন কবে?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "bn_security.txt"
+        ],
+        "answerable": false,
+        "language": "bn",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.24
+      },
+      {
+        "id": "q073",
+        "question": "What is the maternity leave entitlement?",
+        "gold_documents": [],
+        "retrieved_documents": [
+          "hr_leave.txt"
+        ],
+        "answerable": false,
+        "language": "en",
+        "recall": null,
+        "precision": null,
+        "rr": 0.0,
+        "hit": 0,
+        "no_results": 0,
+        "latency_ms": 0.23
+      }
+    ]
+  },
+  "latency_note": "Local ranking with precomputed document vectors; semantic query vectors cached in batches. Excludes model loading, encoding and LLM API latency."
+}
